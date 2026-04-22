@@ -1,26 +1,65 @@
-*{
-    margin :0 ;
+* {
+    margin: 0;
 
 }
+
 body {
-  font-family: "Roboto", sans-serif;
+    font-family: "Roboto", sans-serif;
 }
-.navbar{
-    width:100%;
+
+.navbar {
+    width: 100%;
     height: 50px;
     background-color: black;
 }
-.nav-container{
+
+.nav-container {
     display: flex;
-    align-items: center ;
-    padding: 0px 50px ;
+    align-items: center;
+    padding: 0px 50px;
     height: 100%;
     color: white;
     font-family: "Roboto", sans-serif;
 }
-.logo-con{
-    flex:1;
+
+.searchbar {
+    flex: 3;
+    display: flex;
+    align-items: center;
 }
+
+.searchbar input[type="text"] {
+    width: 100%;
+    height: 30px;
+    padding: 0 10px;
+    margin-right: 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+.auth-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 20px;
+}
+
+.auth-link {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.auth-link:hover {
+    color: #162E93;
+}
+
+.logo-con {
+    flex: 1;
+}
+
 .logo {
     font-family: "Roboto", sans-serif;
     font-size: 30px;
@@ -28,25 +67,49 @@ body {
 
 
 }
-.menue-con{
-    flex:6;
-    
+
+.logo.active {
+    color: rgb(255, 125, 125);
 }
-.menue-items{
+
+.menu-con {
+    flex: 6;
+
+}
+
+.menu-items {
+    font-size: 18px;
     display: flex;
     list-style: none;
 }
-.menue-list{
+
+.menu-list {
+    text-decoration: none;
     margin: 30px;
+    color: white;
 }
-.profile-con{
-    flex:2;
+
+.menu-list:hover {
+    color: #162E93;
+}
+
+.menu-list.active {
+    color: black;
+}
+
+.menu-list.active:hover {
+    color: black;
+}
+
+.profile-con {
+    flex: 2;
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    
+
 }
-.toggle{
+
+.toggle {
     width: 40px;
     height: 20px;
     border-radius: 30px;
@@ -57,27 +120,41 @@ body {
     position: relative;
 
 }
-.toggle-icon{
+
+.toggle-icon {
     color: #2F2FE4;
 }
-.toggle-ball{
+
+.toggle-ball {
     width: 18px;
     height: 18px;
     position: absolute;
     right: 1px;
-    background-color: black ;
+    background-color: black;
     border-radius: 50%;
     transition: 1s ease all;
 }
-.profile-text{
+
+.profile-text {
     margin: 0 20px;
 }
-.profile-pic{
+
+.profile-text.active {
+    color: black;
+}
+
+.profile-pic {
     width: 32px;
     height: 32px;
     border-radius: 50%;
     object-fit: cover;
+    border: 2px solid white;
 }
+
+.profile-pic.active {
+    border-color: black;
+}
+
 .sidebar {
     width: 50px;
     height: 100%;
@@ -88,62 +165,78 @@ body {
     flex-direction: column;
     padding-top: 60px;
     align-items: center;
- 
+
 }
-.left-menue-icon{
+
+.left-menue-icon {
     color: rgb(255, 253, 253);
     font-size: 20px;
     margin-bottom: 40px;
 
 }
 
+.left-menue-icon:hover {
+    color: #162E93;
+}
 
-.container{
-    background-color:#151515;
+.left-menue-icon.active:hover {
+    color: black;
+}
+
+
+.container {
+    background-color: #151515;
     min-height: calc((100vh - 50px));
 }
+
 .content-container {
-    margin-left:50px ;
-}
-.movie-content{
-    height: 50vh;
-    
-}
-
-
-.movie-list-container{
-    padding:0  20px;
     margin-left: 50px;
-    
 }
-.wrapper{
+
+.movie-content {
+    height: 50vh;
+
+}
+
+
+.movie-list-container {
+    padding: 0 20px;
+    margin-left: 50px;
+
+}
+
+.wrapper {
     position: relative;
     overflow: hidden;
 }
-.movie-list{
+
+.movie-list {
     display: flex;
     height: 300px;
     align-items: center;
     transform: translateX(0);
     transition: all 1s ease-in-out;
 }
-.main-list{
+
+.main-list {
     margin-right: 30px;
     position: relative;
-    
+
 }
-.main-list:hover .movie-list-img{
+
+.main-list:hover .movie-list-img {
     transform: scale(1.2);
     margin: 0 30px;
     opacity: 0.5;
 }
-.main-list:hover .title ,
-.main-list:hover .movie-list-desc ,
+
+.main-list:hover .title,
+.main-list:hover .movie-list-desc,
 .main-list:hover .watch {
     opacity: 1;
 }
 
-.movie-list-img{
+.movie-list-img {
     transition: all 0.5s ease-in-out;
     border-radius: 20px;
     width: 270px;
@@ -151,9 +244,9 @@ body {
     object-fit: cover;
 }
 
-.title{
+.title {
     background-color: #333;
-    padding : 0 10px ;
+    padding: 0 10px;
     font-size: 32px;
     font-weight: bold;
     position: absolute;
@@ -162,9 +255,10 @@ body {
     opacity: 0;
     transition: 1s all ease-in-out;
 }
-.movie-list-desc{
+
+.movie-list-desc {
     background-color: #333;
-    padding : 10px ;
+    padding: 10px;
     font-size: 14px;
     position: absolute;
     top: 30%;
@@ -175,7 +269,7 @@ body {
 
 }
 
-.watch{
+.watch {
     padding: 10px;
     color: white;
     border-radius: 10px;
@@ -190,37 +284,56 @@ body {
     transition: 1s all ease-in-out;
 }
 
-.arrow{
+.arrow {
     font-size: 120px;
     position: absolute;
     top: 90px;
-    right: 0; 
+    right: 0;
     color: grey;
     opacity: 0.8;
 }
 
-.container.active{
+.container.active {
     background-color: white;
 }
-.movie-lisst-title.active{
+
+.movie-lisst-title {
+    color: white;
+}
+
+.movie-lisst-title.active {
     color: black;
 }
-.navbar.active{
+
+.navbar.active {
     background-color: white;
 }
-.sidebar.active{
+
+.sidebar.active {
     background-color: white;
 }
-.nav-container.active{
-    color: black;
+
+.nav-container.active {
+    color: rgb(255, 125, 125);
 }
-.left-menue-icon.active{
-    color: black;
+
+.left-menue-icon.active {
+    color: rgb(255, 164, 164);
 }
+
 .toggle.active {
     background-color: black;
 }
-.toggle-ball.active{
+
+.toggle-ball.active {
     background-color: white;
     transform: translateX(-20px);
+}
+
+.auth-links.active .auth-link {
+    color: black;
+}
+
+.auth-links.active .auth-link:hover {
+    color: black;
 }
