@@ -1,0 +1,226 @@
+*{
+    margin :0 ;
+
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+.navbar{
+    width:100%;
+    height: 50px;
+    background-color: black;
+}
+.nav-container{
+    display: flex;
+    align-items: center ;
+    padding: 0px 50px ;
+    height: 100%;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+.logo-con{
+    flex:1;
+}
+.logo {
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    color: #162E93;
+
+
+}
+.menue-con{
+    flex:6;
+    
+}
+.menue-items{
+    display: flex;
+    list-style: none;
+}
+.menue-list{
+    margin: 30px;
+}
+.profile-con{
+    flex:2;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    
+}
+.toggle{
+    width: 40px;
+    height: 20px;
+    border-radius: 30px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+
+}
+.toggle-icon{
+    color: #2F2FE4;
+}
+.toggle-ball{
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    right: 1px;
+    background-color: black ;
+    border-radius: 50%;
+    transition: 1s ease all;
+}
+.profile-text{
+    margin: 0 20px;
+}
+.profile-pic{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.sidebar {
+    width: 50px;
+    height: 100%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    align-items: center;
+ 
+}
+.left-menue-icon{
+    color: rgb(255, 253, 253);
+    font-size: 20px;
+    margin-bottom: 40px;
+
+}
+
+
+.container{
+    background-color:#151515;
+    min-height: calc((100vh - 50px));
+}
+.content-container {
+    margin-left:50px ;
+}
+.movie-content{
+    height: 50vh;
+    
+}
+
+
+.movie-list-container{
+    padding:0  20px;
+    margin-left: 50px;
+    
+}
+.wrapper{
+    position: relative;
+    overflow: hidden;
+}
+.movie-list{
+    display: flex;
+    height: 300px;
+    align-items: center;
+    transform: translateX(0);
+    transition: all 1s ease-in-out;
+}
+.main-list{
+    margin-right: 30px;
+    position: relative;
+    
+}
+.main-list:hover .movie-list-img{
+    transform: scale(1.2);
+    margin: 0 30px;
+    opacity: 0.5;
+}
+.main-list:hover .title ,
+.main-list:hover .movie-list-desc ,
+.main-list:hover .watch {
+    opacity: 1;
+}
+
+.movie-list-img{
+    transition: all 0.5s ease-in-out;
+    border-radius: 20px;
+    width: 270px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.title{
+    background-color: #333;
+    padding : 0 10px ;
+    font-size: 32px;
+    font-weight: bold;
+    position: absolute;
+    top: 10%;
+    left: 60px;
+    opacity: 0;
+    transition: 1s all ease-in-out;
+}
+.movie-list-desc{
+    background-color: #333;
+    padding : 10px ;
+    font-size: 14px;
+    position: absolute;
+    top: 30%;
+    width: 230px;
+    left: 50px;
+    opacity: 0;
+    transition: 1s all ease-in-out;
+
+}
+
+.watch{
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: #2F2FE4;
+    position: absolute;
+    cursor: pointer;
+    bottom: 20px;
+    left: 50px;
+    opacity: 0;
+    transition: 1s all ease-in-out;
+}
+
+.arrow{
+    font-size: 120px;
+    position: absolute;
+    top: 90px;
+    right: 0; 
+    color: grey;
+    opacity: 0.8;
+}
+
+.container.active{
+    background-color: white;
+}
+.movie-lisst-title.active{
+    color: black;
+}
+.navbar.active{
+    background-color: white;
+}
+.sidebar.active{
+    background-color: white;
+}
+.nav-container.active{
+    color: black;
+}
+.left-menue-icon.active{
+    color: black;
+}
+.toggle.active {
+    background-color: black;
+}
+.toggle-ball.active{
+    background-color: white;
+    transform: translateX(-20px);
+}
